@@ -33,7 +33,7 @@ jobs:
         env:
           PAT: ${{ secrets.PAT }}
         run: |
-          git clone https://github.com/SurajKumar-codes/todo-app.git
+          git clone https://github.com/surajbhanupratap/argo-deployment.git
           cd argo-deployment
 
           sed -i 's|image: surajkushwaha321/todo-app:.*|image: surajkushwaha321/todo-app:${{ github.sha }}|' manifest.yml
